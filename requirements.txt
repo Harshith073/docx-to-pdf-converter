@@ -1,0 +1,9 @@
+# Core dependencies for DOCX to PDF conversion
+python-docx>=0.8.11
+reportlab>=3.6.12
+
+# GUI dependencies
+tkinterdnd2>=0.3.0
+
+# Additional utilities
+Pillow>=9.5.0
